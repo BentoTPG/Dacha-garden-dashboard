@@ -200,8 +200,8 @@ export default function App() {
   // ── Init ────────────────────────────────────────────────────────────────
   useEffect(() => {
     // Demo mode: ถ้าไม่มี config → แสดง mock data ให้ดูก่อน
-    const savedUrl  = "SUPABASE_URL_HERE";  // ← แก้ตรงนี้ก่อน deploy
-    const savedKey  = "SUPABASE_ANON_HERE"; // ← แก้ตรงนี้ก่อน deploy
+    const savedUrl  = "https://vssgvyfmjabikchxolgb.supabase.co";  // ← แก้ตรงนี้ก่อน deploy
+    const savedKey  = "sb_publishable_rkoQN9CUN4cS1tKMiHh_kg_n4F2e7ki"; // ← แก้ตรงนี้ก่อน deploy
     const savedNode = "weather-01";
 
     if (savedUrl !== "SUPABASE_URL_HERE") {
